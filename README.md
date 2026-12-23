@@ -2,6 +2,10 @@
 
 A responsive web application designed to help tourists discover nearby hotels and tourist attractions through location-based search and Google Maps integration.
 
+## Live Demo
+
+[Explore Tourist Information System](https://kundansree.github.io/Tourist-Information-System/)
+
 ## Features
 
 - Responsive and user-friendly interface
