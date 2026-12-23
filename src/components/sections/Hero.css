@@ -1,0 +1,251 @@
+
+.cinematic-hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: #151b17;
+  color: #e5dfd2;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: saturate(0.75) brightness(0.8);
+  z-index: -3;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 19, 15, 0.88) 0%,
+      rgba(12, 19, 15, 0.45) 50%,
+      rgba(12, 19, 15, 0.05) 100%
+    ),
+    linear-gradient(
+      0deg,
+      #151b17 0%,
+      transparent 28%,
+      transparent 75%,
+      rgba(12, 19, 15, 0.45) 100%
+    );
+}
+
+.hero-content {
+  width: 100%;
+  padding: 145px 7% 140px;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+}
+
+.hero-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d4b66a;
+  box-shadow: 0 0 15px #d4b66a;
+}
+
+.hero-heading {
+  font-family: "Anton", Impact, sans-serif;
+  font-size: clamp(58px, 10vw, 175px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+
+.hero-heading span {
+  display: block;
+}
+
+.hero-accent {
+  color: #d4b66a;
+}
+
+.hero-description {
+  max-width: 440px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #d2d0c7;
+  margin: 30px 0;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  padding: 7px 7px 7px 24px;
+  background: #d4b66a;
+  color: #151b17;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: background 0.3s ease;
+}
+
+.hero-button span {
+  display: grid;
+  place-items: center;
+  background: #151b17;
+  color: #e5dfd2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #e5dfd2;
+}
+
+.hero-button:hover span {
+  transform: rotate(15deg);
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 5%;
+  right: 5%;
+  padding: 24px 0;
+  border-top: 1px solid rgba(229, 223, 210, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-scroll {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e5dfd2;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.hero-location {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.hero-location small {
+  display: block;
+  margin-top: 5px;
+  color: #aaa99e;
+  font-size: 8px;
+}
+
+.hero-index {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #d4b66a;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 130px 6% 120px;
+  }
+
+  .hero-heading {
+    font-size: clamp(52px, 12vw, 90px);
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-location {
+    display: none;
+  }
+
+  .hero-index {
+    font-size: 8px;
+  }
+
+  .hero-scroll {
+    font-size: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-background {
+    transform: none !important;
+  }
+}
+/* Final hero refinements */
+
+.hero-background {
+  filter: saturate(0.85) brightness(0.95);
+}
+
+.hero-heading {
+  font-size: clamp(58px, 8.5vw, 145px);
+  line-height: 1.02;
+}
+
+.hero-content {
+  padding: 125px 7% 110px;
+}
+
+.hero-eyebrow {
+  margin-bottom: 24px;
+}
+
+.hero-description {
+  margin: 24px 0;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 19, 15, 0.82) 0%,
+      rgba(12, 19, 15, 0.35) 50%,
+      rgba(12, 19, 15, 0.02) 100%
+    ),
+    linear-gradient(
+      0deg,
+      #151b17 0%,
+      transparent 25%,
+      transparent 80%,
+      rgba(12, 19, 15, 0.3) 100%
+    );
+}
+
+@media (max-width: 768px) {
+  .hero-heading {
+    font-size: clamp(48px, 11vw, 85px);
+  }
+
+  .hero-content {
+    padding: 120px 6% 110px;
+  }
+}

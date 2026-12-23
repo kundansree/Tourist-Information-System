@@ -1,10 +1,13 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap");
+
 @import "tailwindcss";
 @source "./components/originkit";
 
 :root {
   font-family: "Manrope", sans-serif;
-  color: #f2efe7;
-  background: #111111;
+  color: #e5dfd2;
+  background: #151b17;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -15,10 +18,15 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  overflow-x: hidden;
 }
 
 #root {
@@ -26,6 +34,25 @@ body {
 }
 
 ::selection {
-  background: #efd12e;
-  color: #111111;
+  background: #d4b66a;
+  color: #151b17;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #151b17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #80704b;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

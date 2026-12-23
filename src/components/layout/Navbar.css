@@ -1,0 +1,106 @@
+
+.travel-navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  padding: 28px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #e5dfd2;
+  border-bottom: 1px solid rgba(229, 223, 210, 0.15);
+}
+
+.travel-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo-dot {
+  color: #d4b66a;
+}
+
+.travel-nav-links {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+}
+
+.travel-nav-links a {
+  color: #e5dfd2;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.travel-nav-links a:hover {
+  color: #d4b66a;
+}
+
+.nav-cta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid rgba(229, 223, 210, 0.5);
+  padding: 12px 20px;
+  border-radius: 40px;
+  color: #e5dfd2;
+  text-decoration: none;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.nav-cta:hover {
+  background: #d4b66a;
+  border-color: #d4b66a;
+  color: #151b17;
+}
+
+.mobile-menu {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #e5dfd2;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .travel-navbar {
+    padding: 22px 5%;
+  }
+
+  .travel-logo {
+    font-size: 18px;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .travel-nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 30px;
+    background: #151b17;
+    flex-direction: column;
+  }
+
+  .travel-nav-links.nav-open {
+    display: flex;
+  }
+}
