@@ -4,6 +4,7 @@ import Hero from "./components/sections/Hero";
 import WireTerrain from "./components/originkit/ui/wire-terrain";
 import TornPaperIntro from "./components/animations/TornPaperIntro";
 import FeaturedDestinations from "./components/sections/FeaturedDestinations";
+import Discover from "./components/sections/Discover";
 
 export default function App() {
     const [showIntro, setShowIntro] = useState(true);
@@ -101,6 +102,10 @@ export default function App() {
                     {/* Section 03 — Featured Destinations */}
 
                     <FeaturedDestinations />
+
+                    {/* Section 04 — Discovery System */}
+
+                    <Discover />
                 </main>
             </div>
         </>
