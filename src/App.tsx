@@ -3,6 +3,7 @@ import Navbar from "./components/layout/Navbar";
 import Hero from "./components/sections/Hero";
 import WireTerrain from "./components/originkit/ui/wire-terrain";
 import TornPaperIntro from "./components/animations/TornPaperIntro";
+import FeaturedDestinations from "./components/sections/FeaturedDestinations";
 
 export default function App() {
     const [showIntro, setShowIntro] = useState(true);
@@ -21,22 +22,22 @@ export default function App() {
                 <Navbar />
 
                 <main>
+                    {/* Section 01 — Hero */}
+
                     <Hero ready={!showIntro} />
+
+                    {/* Section 02 — Terrain */}
 
                     <section
                         id="terrain"
                         className="relative overflow-hidden bg-[#151b17] text-[#e5dfd2]"
                     >
-                        {/* Section heading */}
-
                         <div className="relative z-10 px-[7%] pt-24 pb-10 md:pt-28 md:pb-12">
-
                             <p className="mb-6 text-xs font-medium tracking-[0.3em] text-[#d4b66a]">
                                 02 — INTO THE UNKNOWN
                             </p>
 
                             <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-
                                 <h2
                                     className="text-5xl leading-[1.05] md:text-8xl"
                                     style={{
@@ -53,14 +54,10 @@ export default function App() {
                                     waiting to be explored. Every road
                                     leads somewhere extraordinary.
                                 </p>
-
                             </div>
                         </div>
 
-                        {/* Animated terrain */}
-
                         <div className="relative overflow-hidden bg-[#151b17]">
-
                             <WireTerrain
                                 background="#151b17"
                                 lineColor="#a99560"
@@ -79,26 +76,18 @@ export default function App() {
                                 }}
                             />
 
-                            {/* Smooth upper transition */}
-
                             <div
                                 aria-hidden="true"
                                 className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#151b17] to-transparent"
                             />
 
-                            {/* Smooth lower transition */}
-
                             <div
                                 aria-hidden="true"
                                 className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#151b17] to-transparent"
                             />
-
                         </div>
 
-                        {/* Section footer */}
-
                         <div className="mx-[7%] flex flex-wrap items-center justify-between gap-4 border-t border-[#e5dfd2]/15 py-8">
-
                             <span className="text-[10px] tracking-[0.25em] text-[#d4b66a]">
                                 THE ART OF GETTING LOST
                             </span>
@@ -106,10 +95,12 @@ export default function App() {
                             <span className="text-[10px] tracking-[0.2em] text-[#bdbdb3]">
                                 02 / THE DISCOVERY
                             </span>
-
                         </div>
-
                     </section>
+
+                    {/* Section 03 — Featured Destinations */}
+
+                    <FeaturedDestinations />
                 </main>
             </div>
         </>
