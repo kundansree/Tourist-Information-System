@@ -5,7 +5,7 @@ import WireTerrain from "./components/originkit/ui/wire-terrain";
 import TornPaperIntro from "./components/animations/TornPaperIntro";
 import FeaturedDestinations from "./components/sections/FeaturedDestinations";
 import Discover from "./components/sections/Discover";
-
+import Footer from "./components/layout/Footer";
 export default function App() {
     const [showIntro, setShowIntro] = useState(true);
 
@@ -107,6 +107,7 @@ export default function App() {
 
                     <Discover />
                 </main>
+                <Footer />
             </div>
         </>
     );

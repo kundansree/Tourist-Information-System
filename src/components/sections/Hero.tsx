@@ -85,7 +85,7 @@ export default function Hero({ ready }: HeroProps) {
           begins here.
         </p>
 
-        <a href="#terrain" className="hero-button hero-reveal">
+        <a href="#destinations" className="hero-button hero-reveal">
           Discover the world
           <span><ArrowUpRight size={22} /></span>
         </a>
