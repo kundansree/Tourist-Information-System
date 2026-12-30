@@ -1,0 +1,205 @@
+/* ========================================
+   TERRAVOYAGE FOOTER
+======================================== */
+
+.travel-footer {
+    padding: 85px 7% 0;
+    background: #101510;
+    color: #e5dfd2;
+    border-top: 1px solid rgba(212, 182, 106, 0.18);
+}
+
+.footer-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 55px;
+    border-bottom: 1px solid rgba(229, 223, 210, 0.13);
+}
+
+.footer-eyebrow {
+    color: #d4b66a;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    margin-bottom: 22px;
+}
+
+.footer-heading h2 {
+    font-family: "Anton", sans-serif;
+    font-size: clamp(60px, 9vw, 135px);
+    line-height: 1.05;
+    font-weight: 400;
+    margin: 0;
+}
+
+.footer-heading h2 span {
+    color: #d4b66a;
+}
+
+.footer-message {
+    max-width: 310px;
+    color: #bdbdb3;
+    font-size: 14px;
+    line-height: 1.9;
+    padding-bottom: 5px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 1fr;
+    gap: 50px;
+    padding: 55px 0;
+}
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-decoration: none;
+    color: #e5dfd2;
+}
+
+.footer-logo svg,
+.footer-logo span span {
+    color: #d4b66a;
+}
+
+.footer-brand p {
+    max-width: 280px;
+    color: #bdbdb3;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 18px;
+}
+
+.footer-version {
+    display: inline-block;
+    margin-top: 22px;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: #d4b66a;
+    border: 1px solid rgba(212, 182, 106, 0.3);
+    border-radius: 30px;
+    padding: 7px 13px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.footer-links h3 {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #d4b66a;
+    margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-links > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #bdbdb3;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #d4b66a;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 25px 0;
+    border-top: 1px solid rgba(229, 223, 210, 0.13);
+}
+
+.footer-bottom p,
+.footer-credit {
+    font-size: 11px;
+    color: #a4a69c;
+}
+
+.footer-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-decoration: none;
+    color: #d4b66a;
+    white-space: nowrap;
+}
+
+.travel-footer a:focus-visible {
+    outline: 2px solid #d4b66a;
+    outline-offset: 5px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .footer-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .travel-footer {
+        padding: 60px 6% 0;
+    }
+
+    .footer-heading {
+        padding-bottom: 35px;
+    }
+
+    .footer-heading h2 {
+        font-size: 60px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        padding: 35px 0;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+}
