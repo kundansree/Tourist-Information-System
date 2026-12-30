@@ -17,50 +17,36 @@ export default function Hero({ ready }: HeroProps) {
   useLayoutEffect(() => {
     if (!ready) return;
 
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
+    if (
+        window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches
+    ) {
+        return;
     }
 
     const ctx = gsap.context(() => {
-      gsap.fromTo(
-        ".hero-background",
-        { scale: 1.12 },
-        { scale: 1, duration: 2.5, ease: "power2.out" }
-      );
-
-      gsap.fromTo(
-        ".hero-reveal",
-        { y: 45, opacity: 0 },
-        {
-          y: 0,
-          opacity: 1,
-          duration: 1.1,
-          stagger: 0.16,
-          ease: "power3.out",
-        }
-      );
-
-      gsap.to(".hero-background", {
-        yPercent: 15,
-        ease: "none",
-        scrollTrigger: {
-          trigger: heroRef.current,
-          start: "top top",
-          end: "bottom top",
-          scrub: true,
-        },
-      });
+        gsap.to(".hero-background", {
+            yPercent: 15,
+            ease: "none",
+            scrollTrigger: {
+                trigger: heroRef.current,
+                start: "top top",
+                end: "bottom top",
+                scrub: true,
+            },
+        });
     }, heroRef);
 
     return () => ctx.revert();
-  }, [ready]);
+}, [ready]);
 
   return (
     <section id="home" ref={heroRef} className="cinematic-hero">
       <div
         className="hero-background"
         style={{
-          backgroundImage: `url("${import.meta.env.BASE_URL}destinations/hero.jpg")`,
+          backgroundImage: `url("${import.meta.env.BASE_URL}destinations/hero.webp")`,
         }}
       />
 

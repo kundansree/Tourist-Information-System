@@ -34,55 +34,66 @@ export default function TornPaperIntro({ onComplete }: IntroProps) {
 
             const timeline = gsap.timeline({ onComplete });
 
-            timeline
-                .to(
-                    ".newspaper-strip",
-                    {
-                        xPercent: (i) => (i % 2 === 0 ? -115 : 115),
-                        rotation: (i) => (i % 2 === 0 ? -3 : 3),
-                        duration: 1.1,
-                        stagger: 0.08,
-                        ease: "power3.inOut",
-                    },
-                    0.4
-                )
+timeline
+    .to(
+        ".newspaper-strip",
+        {
+            xPercent: (i) => (i % 2 === 0 ? -115 : 115),
+            rotation: (i) => (i % 2 === 0 ? -3 : 3),
+            duration: 0.8,
+            stagger: 0.05,
+            ease: "power3.inOut",
+        },
+        0.15
+    )
 
-                .to(".newspaper-layer", {
-                    autoAlpha: 0,
-                    duration: 0.1,
-                })
+    .to(
+        ".intro-content",
+        {
+            opacity: 1,
+            y: 0,
+            duration: 0.65,
+            ease: "power2.out",
+        },
+        0.55
+    )
 
-                .to(".intro-content", {
-                    opacity: 1,
-                    y: 0,
-                    duration: 0.7,
-                    ease: "power2.out",
-                })
+    .to(
+        ".intro-brand, .intro-edition, .intro-footer",
+        {
+            opacity: 1,
+            duration: 0.5,
+        },
+        0.75
+    )
 
-                .to(
-                    ".intro-brand, .intro-edition, .intro-footer",
-                    {
-                        opacity: 1,
-                        duration: 0.5,
-                    },
-                    "<"
-                )
+    .to(
+        ".halftone",
+        {
+            opacity: 0.35,
+            duration: 0.5,
+        },
+        0.75
+    )
 
-                .to(
-                    ".halftone",
-                    {
-                        opacity: 0.35,
-                        duration: 0.5,
-                    },
-                    "<"
-                )
+    .to(
+        ".newspaper-layer",
+        {
+            autoAlpha: 0,
+            duration: 0.1,
+        },
+        1.25
+    )
 
-                .to(container.current, {
-                    autoAlpha: 0,
-                    duration: 0.9,
-                    delay: 1.2,
-                    ease: "power2.inOut",
-                });
+    .to(
+        container.current,
+        {
+            autoAlpha: 0,
+            duration: 0.7,
+            ease: "power2.inOut",
+        },
+        2.2
+    );
         }, container);
 
         return () => ctx.revert();

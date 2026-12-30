@@ -28,7 +28,7 @@ export const destinations: Destination[] = [
         tagline: "Beyond the clouds.",
         description:
             "Discover dramatic mountain passes, crystal-clear lakes and landscapes that feel like another world.",
-        image: "ladakh.jpg",
+        image: "ladakh.webp",
         bestTime: "May – September",
     },
     {
@@ -39,7 +39,7 @@ export const destinations: Destination[] = [
         tagline: "Into the green.",
         description:
             "Escape into mist-covered hills, peaceful backwaters and endless stretches of lush tea plantations.",
-        image: "kerala.jpg",
+        image: "kerala.webp",
         bestTime: "September – March",
     },
     {
@@ -50,7 +50,7 @@ export const destinations: Destination[] = [
         tagline: "Stories in stone.",
         description:
             "Explore magnificent palaces, ancient forts and vibrant cities shaped by centuries of royal history.",
-        image: "rajasthan.jpg",
+        image: "rajasthan.webp",
         bestTime: "October – March",
     },
     {
@@ -61,7 +61,7 @@ export const destinations: Destination[] = [
         tagline: "Chasing the tides.",
         description:
             "Find golden beaches, coastal villages, tropical sunsets and a slower rhythm of life.",
-        image: "goa.jpg",
+        image: "goa.webp",
         bestTime: "November – February",
     },
     {
@@ -72,7 +72,7 @@ export const destinations: Destination[] = [
         tagline: "Rise above it all.",
         description:
             "Journey through snowy mountains, pine forests and winding trails in the heart of the Himalayas.",
-        image: "manali.jpg",
+        image: "manali.webp",
         bestTime: "March – June",
     },
     {
@@ -83,7 +83,7 @@ export const destinations: Destination[] = [
         tagline: "Where time stands still.",
         description:
             "Experience ancient traditions, sacred riverside ghats and the timeless spirit of a historic city.",
-        image: "varanasi.jpg",
+        image: "varanasi.webp",
         bestTime: "October – March",
     },
 ];

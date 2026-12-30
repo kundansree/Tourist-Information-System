@@ -5,7 +5,9 @@ import WireTerrain from "./components/originkit/ui/wire-terrain";
 import TornPaperIntro from "./components/animations/TornPaperIntro";
 import FeaturedDestinations from "./components/sections/FeaturedDestinations";
 import Discover from "./components/sections/Discover";
+import SurpriseDestination from "./components/sections/SurpriseDestination";
 import Footer from "./components/layout/Footer";
+
 export default function App() {
     const [showIntro, setShowIntro] = useState(true);
 
@@ -88,6 +90,10 @@ export default function App() {
                             />
                         </div>
 
+                        {/* Interactive Discovery Compass */}
+
+                        <SurpriseDestination />
+
                         <div className="mx-[7%] flex flex-wrap items-center justify-between gap-4 border-t border-[#e5dfd2]/15 py-8">
                             <span className="text-[10px] tracking-[0.25em] text-[#d4b66a]">
                                 THE ART OF GETTING LOST
@@ -107,6 +113,7 @@ export default function App() {
 
                     <Discover />
                 </main>
+
                 <Footer />
             </div>
         </>

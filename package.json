@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/manrope": "^6.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "gsap": "^3.15.1",
     "lucide-react": "^1.96.0",
