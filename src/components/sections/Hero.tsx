@@ -2,8 +2,9 @@
 import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ArrowDown, ArrowUpRight, Globe2 } from "lucide-react";
+import { ArrowDown, Globe2 } from "lucide-react";
 import "./Hero.css";
+import Discover from "./Discover";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -53,29 +54,30 @@ export default function Hero({ ready }: HeroProps) {
       <div className="hero-overlay" />
 
       <div className="hero-content">
-        <div className="hero-eyebrow hero-reveal">
-          <span className="hero-indicator" />
-          FOR THE ENDLESSLY CURIOUS
-        </div>
+  <div className="hero-copy">
+    <div className="hero-eyebrow hero-reveal">
+      <span className="hero-indicator" />
+      FOR THE ENDLESSLY CURIOUS
+    </div>
 
-        <h1 className="hero-heading">
-          <span className="hero-reveal">Beyond</span>
-          <span className="hero-reveal hero-accent">
-            the ordinary.
-          </span>
-        </h1>
+    <h1 className="hero-heading">
+      <span className="hero-reveal">Beyond</span>
+      <span className="hero-reveal hero-accent">
+        the ordinary.
+      </span>
+    </h1>
 
-        <p className="hero-description hero-reveal">
-          Discover extraordinary places, unfamiliar roads,
-          and unforgettable experiences. Your next adventure
-          begins here.
-        </p>
+    <p className="hero-description hero-reveal">
+      Discover extraordinary places, unfamiliar roads,
+      and unforgettable experiences. Your next adventure
+      begins here.
+    </p>
+  </div>
 
-        <a href="#destinations" className="hero-button hero-reveal">
-          Discover the world
-          <span><ArrowUpRight size={22} /></span>
-        </a>
-      </div>
+  <Discover />
+</div>
+
+      
 
       <div className="hero-bottom hero-reveal">
         <a href="#terrain" className="hero-scroll">

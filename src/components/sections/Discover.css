@@ -467,3 +467,117 @@
         transform: none;
     }
 }
+/* Compact hero search */
+
+.cinematic-hero .discover-section {
+    background: transparent;
+    padding: 0;
+    overflow: visible;
+    width: 100%;
+    max-width: 680px;
+    margin-top: 24px;
+    scroll-margin-top: 100px;
+}
+
+.cinematic-hero .discover-layout {
+    display: block;
+}
+
+.cinematic-hero .discover-heading,
+.cinematic-hero .discover-footer,
+.cinematic-hero .discover-form-header,
+.cinematic-hero .discover-note {
+    display: none;
+}
+
+.cinematic-hero .discover-form {
+    padding: 20px;
+    background: rgba(21, 27, 23, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(212, 182, 106, 0.35);
+    border-radius: 16px;
+}
+
+.cinematic-hero .discover-field {
+    margin-bottom: 12px;
+}
+
+.cinematic-hero .discover-field label,
+.cinematic-hero .discover-label {
+    margin-bottom: 8px;
+}
+
+.cinematic-hero .discover-input-wrapper {
+    min-height: 48px;
+    border-radius: 8px;
+}
+
+.cinematic-hero .location-button {
+    margin-bottom: 16px;
+}
+
+.cinematic-hero .discover-categories {
+    gap: 8px;
+}
+
+.cinematic-hero .discover-category {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 6px;
+    gap: 8px;
+    border-radius: 8px;
+}
+
+.cinematic-hero .discover-category svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.cinematic-hero .discover-category strong {
+    font-size: 12px;
+}
+
+.cinematic-hero .discover-category span {
+    display: none;
+}
+
+.cinematic-hero .discover-submit {
+    margin-top: 14px;
+    padding: 5px 5px 5px 18px;
+}
+
+.cinematic-hero .discover-submit-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 20px;
+}
+
+.cinematic-hero .popular-destinations {
+    margin-top: 14px;
+    padding-top: 12px;
+}
+
+.cinematic-hero .popular-destinations p {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .cinematic-hero .discover-form {
+        padding: 14px;
+    }
+
+    .cinematic-hero .discover-category {
+        gap: 5px;
+    }
+
+    .cinematic-hero .discover-category strong {
+        font-size: 10px;
+    }
+
+    .cinematic-hero .discover-category svg {
+        width: 15px;
+        height: 15px;
+    }
+}

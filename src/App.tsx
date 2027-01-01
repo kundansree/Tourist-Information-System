@@ -4,7 +4,6 @@ import Hero from "./components/sections/Hero";
 import WireTerrain from "./components/originkit/ui/wire-terrain";
 import TornPaperIntro from "./components/animations/TornPaperIntro";
 import FeaturedDestinations from "./components/sections/FeaturedDestinations";
-import Discover from "./components/sections/Discover";
 import SurpriseDestination from "./components/sections/SurpriseDestination";
 import Footer from "./components/layout/Footer";
 
@@ -111,7 +110,7 @@ export default function App() {
 
                     {/* Section 04 — Discovery System */}
 
-                    <Discover />
+                    
                 </main>
 
                 <Footer />
